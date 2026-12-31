@@ -1,21 +1,13 @@
-## 🌐Socials
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/dongducmanhyb) 
+![Đồng Đức Mạnh · Unity Game Developer](./banner.svg)
 
-# 💻Tech Stack
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊GitHub Stats :
-![](https://github-readme-stats.vercel.app/api?username=Manhddm&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Manhddm&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Manhddm&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I’m **Mạnh**, a game developer building **casual mobile games** with **Unity and C#**.
 
-[![](https://visitcount.itsvg.in/api?id=Manhddm&icon=0&color=0)](https://visitcount.itsvg.in)
+One of my favorite questions in game development is *when should a tile snap into place?* Too early, and the game takes over. Too late, and a simple move feels fiddly. I love finding that sweet spot where the game feels like an extension of your thumb.
 
-  ## 💰You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/ducmanh20k5@gmail.com) 
+## What I care about
 
-  <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-  
+- **Touch controls** · Make the first move easy to discover and comfortable to repeat.
+- **Game feel** · Give each action a clear response, from a subtle bounce to a level-ending celebration.
+- **Gameplay code** · Keep the rules separate from the visuals so I can try new ideas without rebuilding the scene.
+
+<p align="center"><a href="https://github.com/Manhddm?tab=repositories"><strong>Explore my repositories →</strong></a></p>

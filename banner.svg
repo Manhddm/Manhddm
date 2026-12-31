@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" width="960" height="224">
+<defs><linearGradient id="sky"><stop stop-color="#101629"/><stop offset="1" stop-color="#30265d"/></linearGradient>
+<style>@keyframes hop{50%{transform:translateY(-8px)}}@media(prefers-reduced-motion:no-preference){.float{animation:hop 2.4s ease-in-out infinite}}</style></defs>
+<rect width="960" height="224" rx="18" fill="url(#sky)"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="bold">
+<text x="52" y="55" fill="#72efd5" font-size="15" letter-spacing="3">MANHDDM  /  MOBILE CASUAL</text>
+<text x="49" y="123" fill="#fafaff" font-size="56">Đồng Đức Mạnh</text>
+<text x="52" y="173" fill="#d1caff" font-size="25">Unity Game Developer<tspan fill="#72efd5">  ·  C#</tspan></text></g>
+<path transform="translate(615 89)" fill="#ad9bff" d="M-2-8h4v6h6v4H2v6h-4v-6h-6v-4h6z"/>
+<path transform="translate(886 148)" fill="#ad9bff" d="M-2-8h4v6h6v4H2v6h-4v-6h-6v-4h6z"/>
+<path transform="translate(826 39)" fill="#ad9bff" d="M-2-8h4v6h6v4H2v6h-4v-6h-6v-4h6z"/>
+<path transform="translate(665 48)" fill="#ffda79" d="M-2-8h4v6h6v4H2v6h-4v-6h-6v-4h6z"/>
+<path transform="translate(865 79)" fill="#ffda79" d="M-2-8h4v6h6v4H2v6h-4v-6h-6v-4h6z"/>
+<g transform="translate(673 122)"><g class="tile">
+<path d="M6 0h42v5h6v48h-6v6H6v-6H0V5h6z" fill="#100f2c"/><path d="M6 0h42v5h6v42h-6v6H6v-6H0V5h6z" fill="#a48cff"/><path fill="white" opacity=".5" d="M6 5h36v4H10v10H6z"/>
+</g></g>
+<g transform="translate(735 122)"><g class="tile">
+<path d="M6 0h42v5h6v48h-6v6H6v-6H0V5h6z" fill="#100f2c"/><path d="M6 0h42v5h6v42h-6v6H6v-6H0V5h6z" fill="#68e6ce"/><path fill="white" opacity=".5" d="M6 5h36v4H10v10H6z"/>
+</g></g>
+<g transform="translate(797 122)"><g class="tile">
+<path d="M6 0h42v5h6v48h-6v6H6v-6H0V5h6z" fill="#100f2c"/><path d="M6 0h42v5h6v42h-6v6H6v-6H0V5h6z" fill="#ff988f"/><path fill="white" opacity=".5" d="M6 5h36v4H10v10H6z"/>
+</g></g>
+<g transform="translate(735 57)"><g class="float">
+<path d="M6 0h42v5h6v48h-6v6H6v-6H0V5h6z" fill="#100f2c"/><path d="M6 0h42v5h6v42h-6v6H6v-6H0V5h6z" fill="#ffcd62"/><path fill="white" opacity=".5" d="M6 5h36v4H10v10H6z"/>
+<path fill="#382448" d="M15 21h5v8h-5zM34 21h5v8h-5zM22 31h10v4H22z"/></g></g>
+</svg>
