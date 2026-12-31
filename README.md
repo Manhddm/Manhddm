@@ -1,4 +1,4 @@
-<a href="https://manhddm.github.io/en/"><img src="./banner.svg" width="100%" alt="Đồng Đức Mạnh, Unity Game Developer: a pixel-art Mạnh puts on sunglasses as candy blocks snap into place"></a>
+<a href="https://manhddm.github.io/en/"><img src="./banner.svg" width="100%" alt="Đồng Đức Mạnh, Unity Game Developer, with candy blocks snapping into place on a puzzle board"></a>
 
 <p align="center">
   <a href="https://manhddm.github.io/en/"><img src="https://img.shields.io/badge/Portfolio-72efd5?style=for-the-badge" alt="Portfolio"></a>
