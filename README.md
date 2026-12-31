@@ -44,16 +44,11 @@ One of my favorite questions in game development is *when should a tile snap int
 - **Game feel** · Give each action a clear response, from a subtle bounce to a level-ending celebration.
 - **Gameplay code** · Keep the rules separate from the visuals so I can try new ideas without rebuilding the scene.
 
-## 🛠️ Toolbox
+## 🛠️ Tech stack
 
 ![Unity](https://img.shields.io/badge/Unity-5b46b0?style=for-the-badge&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-5b46b0?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C++-5b46b0?style=for-the-badge&logo=cplusplus&logoColor=white)
-![UniTask](https://img.shields.io/badge/UniTask-30265d?style=for-the-badge)
-![VContainer](https://img.shields.io/badge/VContainer-30265d?style=for-the-badge)
-![R3](https://img.shields.io/badge/R3-30265d?style=for-the-badge)
-![LitMotion](https://img.shields.io/badge/LitMotion-30265d?style=for-the-badge)
-![Addressables](https://img.shields.io/badge/Addressables-30265d?style=for-the-badge)
 
 ## 📝 From my blog
 
